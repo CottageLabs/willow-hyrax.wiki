@@ -5,6 +5,7 @@
     - [ ] Browse everything setup (Dropbox, box...)    
     - [ ] Google analytics setup    
     - [ ] Zotero integration    
+    - [ ] Add seed data
 
 2. Copy all config options from Willow - Databse, Solr, Fedora ...
 
