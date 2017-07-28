@@ -9,9 +9,10 @@
 
 2. Copy all config options from Willow - Databse, Solr, Fedora ...
 
-3. Chinese locale file not modified. Also check other locale files for correctness. Fields modified are
-    - product_name
-    - account_name
-    - institution_name
-    - institution_name_full 
-
+3. Locale files for non-english languages
+    - Chinese locale file for
+        - product_name
+        - account_name
+        - institution_name
+        - institution_name_full 
+    - Dataset locale files in all non-english languages
