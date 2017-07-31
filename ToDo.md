@@ -20,5 +20,5 @@
 4. Fix gem issue
 > The dependency tzinfo-data (>= 0) will be unused by any of the platforms Bundler is installing for. Bundler is installing for ruby but the dependency is only for x86-mingw32, x86-mswin32, x64-mingw32, java. To add those platforms to the bundle, run `bundle lock --add-platform x86-mingw32 x86-mswin32 x64-mingw32 java`.
 
-## Bugs
+## Bugs and enhancements
 See [Issues](https://github.com/CottageLabs/willow-hyrax/issues)
